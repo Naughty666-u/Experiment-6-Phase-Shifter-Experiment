@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{253B484D-2060-45FE-B5DB-A717130D798F}|Experiment 6 Phase Shifter Experiment.csproj|d:\\c#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\experiment 6 phase shifter experiment\\experiment 6 phase shifter experiment\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253B484D-2060-45FE-B5DB-A717130D798F}|Experiment 6 Phase Shifter Experiment.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253B484D-2060-45FE-B5DB-A717130D798F}|Experiment 6 Phase Shifter Experiment.csproj|D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{253B484D-2060-45FE-B5DB-A717130D798F}|Experiment 6 Phase Shifter Experiment.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253B484D-2060-45FE-B5DB-A717130D798F}|Experiment 6 Phase Shifter Experiment.csproj|d:\\c#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\experiment 6 phase shifter experiment\\experiment 6 phase shifter experiment\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253B484D-2060-45FE-B5DB-A717130D798F}|Experiment 6 Phase Shifter Experiment.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253B484D-2060-45FE-B5DB-A717130D798F}|Experiment 6 Phase Shifter Experiment.csproj|D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253B484D-2060-45FE-B5DB-A717130D798F}|Experiment 6 Phase Shifter Experiment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T06:02:56.42Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T06:11:56.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\MainForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "MainForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T06:25:46.97Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "D:\\C#\u8BFE\u7A0B\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u5F00\u6E90\u6D4B\u63A7\u6280\u672F\uFF08\u66DC\u660E\u73ED\uFF09\u8D44\u6599\u5206\u4EAB\\\u7B2C\u516D\u8282\u8BFE\u8D44\u6599\\Experiment 6 Phase Shifter Experiment\\Experiment 6 Phase Shifter Experiment\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T06:26:44.636Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

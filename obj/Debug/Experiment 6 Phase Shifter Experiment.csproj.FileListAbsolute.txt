@@ -1,0 +1,49 @@
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\bin\Debug\MathNet.Numerics.dll
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\bin\Debug\P2000.dll
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\bin\Debug\SeeSharpTools.JY.DSP.Fundamental.dll
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\bin\Debug\SeeSharpTools.JY.GUI.dll
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\bin\Debug\SeeSharpTools.JY.Mathematics.dll
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment 6 Phase Shifter Experiment.csproj.AssemblyReference.cache
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment 6 Phase Shifter Experiment.csproj.GenerateResource.cache
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment 6 Phase Shifter Experiment.csproj.CoreCompileInputs.cache
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\obj\Debug\Experime.76624B63.Up2Date
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\bin\Debug\Experiment6.exe.config
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\bin\Debug\Experiment6.exe
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\bin\Debug\Experiment6.pdb
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.MainForm.resources
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.Properties.Resources.resources
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.exe
+C:\Users\JYTEK\source\repos\P2000LabExamples\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.pdb
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\bin\Debug\Experiment6.exe.config
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\bin\Debug\Experiment6.exe
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\bin\Debug\Experiment6.pdb
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\bin\Debug\MathNet.Numerics.dll
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\bin\Debug\P2000.dll
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\bin\Debug\SeeSharpTools.JY.DSP.Fundamental.dll
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\bin\Debug\SeeSharpTools.JY.GUI.dll
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\bin\Debug\SeeSharpTools.JY.Mathematics.dll
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment 6 Phase Shifter Experiment.csproj.AssemblyReference.cache
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.MainForm.resources
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.Properties.Resources.resources
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment 6 Phase Shifter Experiment.csproj.GenerateResource.cache
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment 6 Phase Shifter Experiment.csproj.CoreCompileInputs.cache
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\obj\Debug\Experime.76624B63.Up2Date
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.exe
+D:\Downloads\简仪科技 开源测控\2024 开源测控 课件\7\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.pdb
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\bin\Debug\Experiment6.exe.config
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\bin\Debug\Experiment6.exe
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\bin\Debug\Experiment6.pdb
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\bin\Debug\MathNet.Numerics.dll
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\bin\Debug\P2000.dll
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\bin\Debug\SeeSharpTools.JY.DSP.Fundamental.dll
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\bin\Debug\SeeSharpTools.JY.GUI.dll
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\bin\Debug\SeeSharpTools.JY.Mathematics.dll
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment 6 Phase Shifter Experiment.csproj.AssemblyReference.cache
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.exe.config
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.MainForm.resources
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.Properties.Resources.resources
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment 6 Phase Shifter Experiment.csproj.GenerateResource.cache
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment 6 Phase Shifter Experiment.csproj.CoreCompileInputs.cache
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\obj\Debug\Experime.76624B63.Up2Date
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.exe
+D:\C#课程\开源测控技术（曜明班）资料分享\开源测控技术（曜明班）资料分享\第六节课资料\Experiment 6 Phase Shifter Experiment\Experiment 6 Phase Shifter Experiment\obj\Debug\Experiment6.pdb
